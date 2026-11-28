@@ -150,7 +150,7 @@ This project showcases the ability to:
 **Jean-Martial Gahoussou**  
 GitHub: [@JWulfran](https://github.com/JWulfran)
 
-[![Built with Vivek P.](https://img.shields.io/badge/Buit_with_Vivek_P-F5B301?style=for-the-badge)](https://github.com/dataprodigy1/SQLCaseStudy_IPL)
+[![Built with Data Prodigy](https://img.shields.io/badge/Built_with_dataprodigy1-F5B301?style=for-the-badge)](https://github.com/dataprodigy1/SQLCaseStudy_IPL)
 
 ---
 
